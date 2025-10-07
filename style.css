@@ -1,0 +1,99 @@
+/* Cores principais: azul, vermelho e branco */
+:root {
+    --azul: #0033cc;
+    --vermelho: #cc0000;
+    --branco: #ffffff;
+    --cinza: #f2f2f2;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cinza);
+    color: #222;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  h1, h2 {
+    margin: 10px 0;
+  }
+  
+  main {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+  }
+  
+  section {
+    background-color: var(--branco);
+    border: 2px solid var(--azul);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+    color: var(--azul);
+    margin-top: 10px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  
+  .botoes {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button.azul {
+    background-color: var(--azul);
+  }
+  
+  button.vermelho {
+    background-color: var(--vermelho);
+  }
+  
+  button.azul:hover {
+    background-color: #0044ff;
+  }
+  
+  button.vermelho:hover {
+    background-color: #ff0000;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  th, td {
+    border: 1px solid
+  
